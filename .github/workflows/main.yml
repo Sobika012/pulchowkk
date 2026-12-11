@@ -22,5 +22,5 @@ jobs:
  
       - name: Deploy Website to S3 
         run: |
-          aws s3 sync ./public s3://--delete
+          aws s3 sync ./public s3://pulchowkk--delete
           
