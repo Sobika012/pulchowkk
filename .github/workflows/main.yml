@@ -3,7 +3,7 @@ name: Upload Website
 on: 
   push: 
     branches: 
-      - master 
+      - main
  
 jobs: 
   deploy: 
@@ -22,7 +22,5 @@ jobs:
  
       - name: Deploy Website to S3 
         run: | 
-          aws s3 sync . s3://sobika-thing \ 
-            --delete \ 
-            --exclude ".git/*" \ 
-            --exclude ".github/*"
+          aws s3 sync ./public s3://sobika-thing \ 
+            --delete
